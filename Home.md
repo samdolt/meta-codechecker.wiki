@@ -9,6 +9,7 @@ git clone --depth 1 -b "${OE_VERSION_NAME}-${OE_VERSION}" https://git.yoctoproje
 cd poky
 git clone --depth 1 -b ${OE_VERSION_NAME} https://github.com/openembedded/meta-openembedded.git
 git clone --depth 1 -b ${OE_VERSION_NAME} https://github.com/kraj/meta-clang.git
+git clone --depth 1 -b master https://github.com/dl9pf/meta-codechecker.git
 
 docker run --rm -it -v $(pwd):$(pwd) crops/poky --workdir=$(pwd)
 
