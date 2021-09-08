@@ -19,4 +19,10 @@ bitbake-layers add-layer ../meta-openembedded/meta-python
 bitbake-layers add-layer ../meta-clang
 bitbake-layers add-layer ../meta-codechecker
 bitbake simple-helloworld
+
+exit
+
+tar -cvf sstate-cache.tar sstate-cache
+curl --upload-file ./sstate-cache.tar https://transfer.sh/sstate-cache.tar
+
 ```
