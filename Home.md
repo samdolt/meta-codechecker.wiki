@@ -23,17 +23,5 @@ bitbake simple-helloworld
 exit
 
 cd ~/workdir/poky/build
-tar -cvf sstate-cache.tar sstate-cache
-
-cd ~/workdir
-git clone git@github.com:samdolt/meta-codechecker-lfs-cache.git
-cd meta-codechecker-lfs-cache
-git lfs install
-git lfs track "*.tar"
-git lfs add .gitattributes
-
-mv ~/workdir/poky/build/sstate-cache.tar sstate-cache_${OE_VERSION}.tar
-git add .
-git commit -m "add sstate-cache_${OE_VERSION_NAME}-${OE_VERSION}.tar"
-git push
+tar -cvf sstate-cache_${OE_VERSION_NAME}-${OE_VERSION}.tar sstate-cache
 ```
