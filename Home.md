@@ -34,6 +34,6 @@ git lfs add .gitattributes
 
 mv ~/workdir/poky/build/sstate-cache.tar sstate-cache_${OE_VERSION}.tar
 git add .
-git commit -m "add sstate-cache_${OE_VERSION}.tar"
+git commit -m "add sstate-cache_${OE_VERSION_NAME}-${OE_VERSION}.tar"
 git push
 ```
